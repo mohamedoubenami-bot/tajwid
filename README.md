@@ -1,6 +1,6 @@
 # Tajwid essentiel
 
-Maquette d'apprentissage des règles essentielles du tajwid (lecture Hafs), en français.
+Web app d'apprentissage des règles essentielles du tajwid (lecture Hafs), en français.
 
 - **Bases** : chaque notion expliquée depuis zéro
 - **Cours** : six leçons, avec versets colorés et exemples à écouter
@@ -8,18 +8,28 @@ Maquette d'apprentissage des règles essentielles du tajwid (lecture Hafs), en f
 
 Toutes les lettres et tous les signes sont cliquables.
 
-## Lancer la page
+L'app s'installe sur téléphone et ordinateur, fonctionne hors connexion après la première visite et garde la progression dans le navigateur.
 
-Aucune installation : ouvrir `index.html` dans un navigateur, ou lancer `python3 -m http.server` puis aller sur http://localhost:8000.
-Les polices viennent de Google Fonts et demandent une connexion.
+## Lancer en local
 
-## Contenu
+```
+npm start    # puis http://localhost:8000
+npm test     # vérifie sons, contenu et copie hors connexion
+```
 
-- `index.html` : toute l'application (HTML, CSS et JavaScript)
-- `audio/` : extraits de récitation
+Aucune dépendance ni étape de construction. Les chemins sont relatifs : le dossier peut être servi tel quel par GitHub Pages.
+
+## Organisation
+
+- `js/contenu.js` : leçons, questions, notions, signes, lettres, grammaire
+- `js/app.js` : affichage, écoute, bulles, exercice
+- `js/suivi.js` : progression
+- `sw.js` : hors connexion. Ajouter tout nouveau fichier à sa liste, et changer `VERSION` quand un son, une police ou une icône change.
+- `audio/`, `polices/`, `icones/`
 
 ## Sources et réserves
 
-- Récitation : cheikh Mahmoud Khalil Al-Husary, version d'enseignement, via everyayah.com. Droits d'utilisation non vérifiés : à faire avant toute diffusion publique.
+- Récitation : cheikh Mahmoud Khalil Al-Husary, version d'enseignement, via everyayah.com. Aucune licence claire trouvée pour une rediffusion publique (vérifié le 26/12/2026) : à trancher avant la mise en ligne.
 - Minutage des mots : quran.com.
 - Explications à faire relire par un enseignant de tajwid.
+- Polices Amiri Quran, Noto Naskh Arabic et Figtree : licence OFL, textes dans `polices/`.
