@@ -17,6 +17,8 @@ npm start    # puis http://localhost:8000
 npm test     # vérifie sons, contenu et copie hors connexion
 ```
 
+La page demande aux moteurs de recherche de ne pas l'afficher (balise `robots` dans `index.html`).
+
 Aucune dépendance ni étape de construction. Les chemins sont relatifs : le dossier peut être servi tel quel par GitHub Pages.
 
 ## Organisation
@@ -29,7 +31,7 @@ Aucune dépendance ni étape de construction. Les chemins sont relatifs : le dos
 
 ## Sources et réserves
 
-- Récitation : cheikh Mahmoud Khalil Al-Husary, version d'enseignement, via everyayah.com. Aucune licence claire trouvée pour une rediffusion publique (vérifié le 26/12/2026) : à trancher avant la mise en ligne.
+- Récitation : cheikh Mahmoud Khalil Al-Husary, version d'enseignement, via everyayah.com. Aucune licence claire trouvée pour une rediffusion publique (vérifié le 26/12/2026). Aucun droit n'est accordé ici sur ces enregistrements.
 - Minutage des mots : quran.com.
 - Explications à faire relire par un enseignant de tajwid.
 - Polices Amiri Quran, Noto Naskh Arabic et Figtree : licence OFL, textes dans `polices/`.
